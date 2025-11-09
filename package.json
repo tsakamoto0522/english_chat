@@ -1,0 +1,38 @@
+{
+  "name": "english-conversation-app",
+  "version": "2.0.0",
+  "description": "リアルタイム英会話練習アプリケーション",
+  "main": "backend/server.js",
+  "scripts": {
+    "install-deps": "cd backend && npm install",
+    "start": "cd backend && npm start",
+    "dev": "cd backend && npm run dev",
+    "serve-frontend": "npx http-server public -p 8080 --cors",
+    "setup": "npm run install-deps && npm run serve-frontend",
+    "start-all": "concurrently \"npm run start\" \"npm run serve-frontend\"",
+    "test": "cd backend && npm test"
+  },
+  "devDependencies": {
+    "concurrently": "^7.6.0",
+    "http-server": "^14.1.1"
+  },
+  "keywords": [
+    "english",
+    "conversation",
+    "realtime",
+    "speech-recognition",
+    "ai",
+    "openai",
+    "language-learning"
+  ],
+  "author": "Claude Code",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/english-conversation-app.git"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  }
+}
